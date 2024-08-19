@@ -1,3 +1,3 @@
-[Vision](../../wiki/Vision%20Statement)  
-[Requirements](../../wiki/Requirements)  
+* [[Vision]]
+* [[Requirements]] 
 * [[Project Plan]]
