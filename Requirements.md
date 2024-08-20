@@ -1,1 +1,3 @@
-Django
+## functional requirements.   
+
+## non-functional requirements.  
