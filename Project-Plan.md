@@ -53,7 +53,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Unit test for issue tracking, and automated testing.
 - GitHub Wiki for project documents.
 - GitHub Project for backlog, task planning, and iteration task boards.
-- PyCharm IDE for coding and running tests.
+- Visual Studio Code for coding and running tests.
 
 
 ## Timeline
