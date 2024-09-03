@@ -8,7 +8,7 @@ Each Question can have more than one Choice.
 
 ## Iteration 3 Domain Model
 
-![Iter3 drawio](https://github.com/user-attachments/assets/d0bc780d-e5d6-4b4f-9938-acf34e6df725)
+![Iter3 diagram drawio](https://github.com/user-attachments/assets/7415b0bf-e7be-40e1-aef7-eeed0e91a00c)
 
 - Question: Represents the poll question
    - question stored the question text and is used by choice 
@@ -20,4 +20,12 @@ Each Question can have more than one Choice.
    - each vote is made by a user
 
 ## Python Code for Counting Votes:
+example of how to use this new model to count the number of votes for a given choice:  
+
+```
+    def votes(choice: Choice) -> int:
+        """Return the total number of votes for a choice."""
+        return Vote.objects.filter(choice=choice).count()
+```
+
 
