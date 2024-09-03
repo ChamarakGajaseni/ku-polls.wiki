@@ -1,19 +1,18 @@
 ## Goal
 
+The objective of this iteration is to add an end date to polls, improve the navigation and page layout, and add some useful methods so that views can query a poll using methods instead of testing attributes directly.  
 
 ## Milestone  
 
-1. Application display list of poll questions
-2. Application display the detailed page of each question with choices. 
-3. Application display result page for each questions with total voted amount for each choices.
+1. Application have ending date and pending period for each polls.
+2. Application allow user to navigates back and forth between pages.
+3. Application passed all the test cases.
 
 ## Features  
 
-1. Display a list of poll questions with multiple choices.  
-2. Visitor can select a poll question and select (“vote”) for a choice. His vote is added to the total for that choice.  
-3. Visitor can see total votes for each choice in a poll.
-4. Each poll has a publication date (start date) & is visible only on or after this date.
-5. Poll questions and choices can be added or changed using the admin interface
+1. Poll questions have ending date 
+2. The polls displayed will be checked in Question model if it can be vote.  
+3. More navigation between pages (to poll result and back to index page)
 
 ## Acceptance Criteria
 
