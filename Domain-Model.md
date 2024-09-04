@@ -20,8 +20,15 @@ Each Question can have more than one Choice.
    - each vote is made by a user
 
 ## Python Code for Counting Votes:
+
 example of how to use this new model to count the number of votes for a given choice:  
 
+```
+def votes(choice: Choice) -> int:
+"""Return the total number of votes for a choice."""
+TODO  python code to return the number of votes (in progress)
+
+```
 
 
 
