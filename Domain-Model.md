@@ -24,9 +24,11 @@ Each Question can have more than one Choice.
 example of how to use this new model to count the number of votes for a given choice:  
 
 ```
+from .models import Choice, Vote
+
 def votes(choice: Choice) -> int:
 """Return the total number of votes for a choice."""
-TODO  python code to return the number of votes (in progress)
+   return Vote.objects.filter(choice=choice).count()
 
 ```
 
