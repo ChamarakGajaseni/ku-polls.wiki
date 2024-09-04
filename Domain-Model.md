@@ -27,7 +27,7 @@ example of how to use this new model to count the number of votes for a given ch
 from .models import Choice, Vote
 
 def votes(choice: Choice) -> int:
-"""Return the total number of votes for a choice."""
+   """Return the total number of votes for a choice."""
    return Vote.objects.filter(choice=choice).count()
 
 ```
