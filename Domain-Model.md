@@ -28,7 +28,7 @@ from .models import Choice, Vote
 
 def votes(choice: Choice) -> int:
    """Return the total number of votes for a choice."""
-   return Vote.objects.filter(choice=choice).count()
+   return len(Vote.objects.filter(choice=choice))
 
 ```
 
